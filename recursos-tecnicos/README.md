@@ -6,9 +6,7 @@ Esta pasta documenta os recursos tecnológicos utilizados no torneio: robôs LEG
 
 ## Documentos
 
-- [Lógica de controle](logica-de-controle.md): interpretação dos blocos e das condições por cor.
 - [Arquitetura do sistema](arquitetura-do-sistema.md): componentes e portas observáveis.
-- [Testes e limitações](testes-e-limitacoes.md): estado do desenvolvimento no relatório parcial e evidências disponíveis.
 - [Imagem da programação](../materiais-didaticos/programacao-ev3.png): registro já disponibilizado na seção de materiais didáticos.
 
 ## Características identificadas
